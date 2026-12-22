@@ -112,15 +112,36 @@ const railingTypes = [
     ],
     specs: 'Alloy 6063-T6 | 20-25 micron Anodized / Qualicoat powder finish | Modular brackets',
   },
+  {
+    id: 'pvd-railing',
+    name: 'PVD Coated Railing (Titanium Gold, Champagne, Rose Gold & Matte Black)',
+    subtitle: 'Ultra-luxury vacuum titanium-coated SS 304/316 balustrades for designer staircases & duplexes',
+    image: '/images/services/pvd-railing.webp',
+    alt: 'Luxury PVD titanium champagne-gold coated stainless steel and toughened glass duplex railing in Mangaluru villa',
+    description:
+      'Physical Vapor Deposition (PVD) railings represent the pinnacle of contemporary luxury interior and covered architectural metalwork. By molecularly bonding titanium-nitride onto certified SS 304 or marine-grade SS 316 inside a high-vacuum chamber, we achieve rich, non-fading metallic finishes—Champagne Gold, Mirror Gold, Rose Gold, Antique Bronze, and Titanium Black—paired seamlessly with crystal-clear or fluted toughened glass.',
+    benefits: [
+      'Molecularly bonded vacuum PVD titanium layer—up to 10× harder than conventional electroplating or paint',
+      'Tarnish-proof, scratch-resistant metallic luster that will not peel, flake, or oxidize in humid coastal air',
+      'Available in Mirror High-Gloss, Satin Hairline Brush, and Bead-Blasted Matte designer textures',
+      'Invisible argon TIG welds and precision mitered corners crafted for luxury marble & floating staircases',
+    ],
+    bestUseCases: [
+      'Upscale duplex villa floating staircases, double-height atrium mezzanines, and luxury entrance lobbies',
+      'Boutique hotels, jewellery showrooms, fine-dining interiors, and penthouses across Mangaluru & Udupi',
+      'Covered portico balconies and designer CNC laser-cut balustrade feature screens',
+    ],
+    specs: 'SS 304 / SS 316 Base | Vacuum Titanium PVD (Gold / Champagne / Rose Gold / Black) | 12mm Toughened Glass',
+  },
 ];
 ---
 
 <Layout
-  title="Steel, GI, Glass, Wood & Aluminium Railings in Mangaluru"
-  description="Master fabrication of SS 304/316, galvanized GI, frameless toughened glass, wood, and aluminium railings across Surathkal, Mangaluru, and coastal Karnataka."
+  title="Steel, PVD Coated, Glass, GI, Wood & Aluminium Railings in Mangaluru"
+  description="Master fabrication of PVD titanium gold/black railings, SS 304/316, frameless toughened glass, galvanized GI, wood, and aluminium railings across Surathkal, Mangaluru, and coastal Karnataka."
   serviceSchema={{
-    name: 'Architectural Railing Fabrication & Installation',
-    description: 'Precision fabrication of stainless steel, GI, toughened glass balustrades, wood handrails, and aluminium railing systems.',
+    name: 'Architectural & PVD Coated Railing Fabrication & Installation',
+    description: 'Precision fabrication of PVD titanium coated luxury railings, stainless steel, GI, toughened glass balustrades, wood handrails, and aluminium railing systems.',
     serviceType: 'Railing & Balustrade Fabrication',
   }}
   videoSchema={{
@@ -133,9 +154,9 @@ const railingTypes = [
 >
   <!-- Page Banner with Video Background -->
   <PageBanner
-    title="Architectural Railings: Steel, GI, Glass, Wood & Aluminium"
-    subtitle="Engineered for high wind-resistance, safety compliance, and zero coastal corrosion. 900+ completed installations across Surathkal, Mangaluru, and coastal Karnataka."
-    badge="900+ COMPLETED RAILING PROJECTS"
+    title="Architectural Railings: PVD Coated, Glass, Steel, GI, Wood & Aluminium"
+    subtitle="Engineered for luxury aesthetics, high wind-resistance, and zero coastal corrosion. 900+ completed installations across Surathkal, Mangaluru, and coastal Karnataka."
+    badge="6 PRECISION RAILING SYSTEMS • 900+ PROJECTS"
     video={bannerVideo}
     breadcrumbs={[
       { label: 'Services', href: '/services/' },
@@ -145,7 +166,7 @@ const railingTypes = [
   />
 
   <!-- Quick Railing Type Anchor Jump -->
-  <div class="bg-white/90 border-b border-zinc-200 sticky top-20 z-30 backdrop-blur-md shadow-sm">
+  <div class="bg-white/95 border-b border-zinc-200 sticky top-[72px] sm:top-[84px] md:top-[92px] lg:top-[104px] z-30 backdrop-blur-md shadow-sm">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 overflow-x-auto scrollbar-none flex items-center gap-2">
       <span class="text-xs font-bold text-amber-800 uppercase tracking-wider shrink-0 mr-2">Jump To:</span>
       {railingTypes.map((r) => (
@@ -165,7 +186,7 @@ const railingTypes = [
       {railingTypes.map((item, index) => (
         <div
           id={item.id}
-          class="scroll-mt-36 pt-6 border-t border-zinc-200 first:border-t-0 first:pt-0"
+          class="scroll-mt-44 pt-6 border-t border-zinc-200 first:border-t-0 first:pt-0"
         >
           <div class={`grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center ${index % 2 === 1 ? 'lg:flex-row-reverse' : ''}`}>
             

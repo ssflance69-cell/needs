@@ -8,10 +8,73 @@ const bannerVideo = mediaManifest.banners.windows;
 
 const windowTypes = [
   {
+    id: 'upvc-window',
+    name: 'uPVC Window Systems (Casement, Fixed & Tilt-Turn)',
+    subtitle: 'Fusion-welded multi-chamber UV-stabilized uPVC frames built for zero coastal corrosion & acoustic calm',
+    image: '/images/services/upvc-window.webp?v=2',
+    alt: 'Fusion-welded white multi-chamber uPVC casement and fixed acoustic window installed in Mangaluru villa',
+    description:
+      'Engineered specifically for humid, high-salinity coastal environments, our lead-free UV-stabilized uPVC windows completely eliminate rust, rotting, and repainting. Each multi-chamber profile is reinforced internally with galvanized steel cores and 45-degree heat-fusion welded at the corners to block driving 3,500mm Mangaluru monsoon rain, street noise, and tropical heat transfer.',
+    benefits: [
+      '100% immune to coastal salt-air corrosion, termites, swelling, and UV yellowing',
+      '45° heat-fusion welded corners with double EPDM gaskets for zero monsoon water seepage',
+      'Multi-chamber profile insulation lowers indoor AC cooling loads and blocks up to 38 dB noise',
+      'Internal heavy-gauge GI steel reinforcement resists cyclonic coastal wind pressures',
+    ],
+    bestUseCases: [
+      'Sea-facing villas and coastal residences in Surathkal, Panambur, Mulki, and Uchila',
+      'Air-conditioned bedrooms, study rooms, and hospital suites needing high acoustic & thermal insulation',
+      'Modern apartments seeking pristine white, walnut woodgrain, or anthracite matte finishes',
+    ],
+    specs: 'Multi-chamber UV-stabilized uPVC | GI Steel Core | 45° Fusion Welded | Double EPDM Seals',
+  },
+  {
+    id: 'two-track-window',
+    name: '2-Track Sliding Windows (uPVC & Aluminium)',
+    subtitle: 'Space-saving twin-rail horizontal glide windows with silent rollers & recessed multipoint locks',
+    image: '/images/services/two-track-window.webp?v=2',
+    alt: 'Sleek 2-track horizontal sliding glass window mounted on black granite sill in Mangaluru apartment',
+    description:
+      'Our 2-track sliding window systems deliver effortless horizontal operation without intruding into interior curtains or exterior balcony walkways. Built in both slim-line architectural aluminium and multi-chamber uPVC, the twin-rail bottom profile incorporates stepped monsoon drainage slots, interlocking central mullions, and heavy-duty stainless steel / polymer ball-bearing rollers.',
+    benefits: [
+      'Zero swing-clearance footprint—saves interior room space and clears exterior safety grills',
+      'Interlocking wind-stop central profiles with high-density wool-pile and EPDM weather seals',
+      'Stepped outer sloped sill track rapidly drains heavy monsoon downpours outward',
+      'Ergonomic recessed flush handles or multi-point crescent locks for tamper-proof security',
+    ],
+    bestUseCases: [
+      'Apartment bedrooms, modular kitchens, and compact living openings across Mangaluru',
+      'Windows paired with external security grills where outward-opening sashes are restricted',
+      'Commercial offices, clinics, and educational campuses requiring smooth, low-maintenance operation',
+    ],
+    specs: '2-Track Twin-Rail Profile (uPVC / 6063-T6 Aluminium) | 5mm–12mm Toughened / DGU Glass | Silent Rollers',
+  },
+  {
+    id: 'three-track-window',
+    name: '3-Track Sliding Windows (Dual Glass + SS Mosquito Mesh)',
+    subtitle: 'Triple-rail coastal ventilation system with dedicated stainless steel anti-insect mesh shutter',
+    image: '/images/services/three-track-window.webp?v=2',
+    alt: 'Precision 3-track sliding window with dual glass shutters and dedicated SS 304 mosquito mesh track in Mangaluru villa',
+    description:
+      'Designed for tropical coastal living where fresh sea breeze is essential but mosquitoes and insects are a year-round concern. Our 3-track sliding window integrates two smooth-gliding toughened glass shutters on the outer/middle rails plus a dedicated third inner rail carrying a black powder-coated SS 304 fine-weave mosquito mesh shutter—allowing full bug-free cross-ventilation day and night.',
+    benefits: [
+      'Dedicated 3rd track houses a rustproof SS 304 black fine-mesh shutter that never sags or tears',
+      'Up to 66% clear opening width when 3 glass shutters are stacked, maximizing coastal airflow',
+      'High-visibility dark SS mesh preserves crystal-clear garden and sea views without glare',
+      'Available in both heavy-duty anodized/powder-coated Aluminium and fusion-welded uPVC series',
+    ],
+    bestUseCases: [
+      'Living room balcony sliders, master bedrooms, and garden-facing openings in Surathkal & Mangaluru',
+      'Lush green residential neighborhoods (Kadri, Bejai, Kulai, Udupi) needing 24/7 insect-free breeze',
+      'Wide veranda apertures and sit-out enclosures requiring wide-span sliding glass and mesh',
+    ],
+    specs: '3-Track Triple-Rail (uPVC / Aluminium) | SS 304 Black Anti-Rust Mesh | Multi-Point Locking',
+  },
+  {
     id: 'steel-window',
     name: 'Steel Window Systems & High-Security Grills',
     subtitle: 'Precision welded mild steel frames with integrated security bars',
-    image: '/images/services/steel-window.webp',
+    image: '/images/services/steel-window.webp?v=2',
     alt: 'Custom welded steel window frame and safety grill in Surathkal, Mangaluru',
     description:
       'Engineered for ultimate burglary resistance and enduring structural strength. Our steel windows are built using heavy-gauge cold-rolled hollow tubes, solid steel flats, and laser-cut decorative safety grills. Every weld seam is ground flush and treated with multi-coat anti-corrosive primer.',
@@ -32,7 +95,7 @@ const windowTypes = [
     id: 'gi-window',
     name: 'GI Window Systems (Galvanized Iron)',
     subtitle: 'Zinc-passivated anti-rust window frames built for severe coastal monsoons',
-    image: '/images/services/gi-window.webp',
+    image: '/images/services/gi-window.webp?v=2',
     alt: 'Zinc-coated GI window profiles for coastal weather in Mangaluru',
     description:
       'Coastal Mangaluru receives heavy monsoon rainfall exceeding 3,500mm annually, combined with humid sea breeze. Our GI windows utilize continuous hot-dip galvanized steel sheet profiles treated with chromate conversion coating, ensuring zero rust formation while offering higher structural stiffness than vinyl or thin plastics.',
@@ -74,11 +137,11 @@ const windowTypes = [
 ---
 
 <Layout
-  title="Steel, GI & Aluminium Windows in Mangaluru & Surathkal"
-  description="High-precision custom steel security windows, weather-sealed GI windows, and modern acoustic sliding aluminium windows engineered for coastal Karnataka."
+  title="uPVC, 2-Track & 3-Track Sliding, Aluminium, GI & Steel Windows in Mangaluru"
+  description="Precision uPVC windows, 2-track & 3-track sliding windows with SS mosquito mesh, acoustic aluminium windows, weather-sealed GI & steel security windows in Surathkal, Mangaluru."
   serviceSchema={{
-    name: 'Architectural Window Fabrication & Installation',
-    description: 'Custom steel security windows, rustproof GI window systems, and precision sliding aluminium windows in Mangaluru.',
+    name: 'uPVC, 2-Track, 3-Track, Aluminium, GI & Steel Window Fabrication',
+    description: 'Fusion-welded uPVC windows, 2-track and 3-track sliding windows with SS mosquito mesh, aluminium windows, and steel/GI security windows in Mangaluru.',
     serviceType: 'Window Fabrication & Glazing',
   }}
   videoSchema={{
@@ -91,9 +154,9 @@ const windowTypes = [
 >
   <!-- Page Banner with Video Background -->
   <PageBanner
-    title="Custom Steel, GI & Aluminium Window Systems"
-    subtitle="Engineered for severe coastal monsoons, wind-pressure resistance, and noise reduction. Precision manufactured at our Surathkal workshop for homes across Mangaluru."
-    badge="WEATHER-SEALED COASTAL WINDOWS"
+    title="uPVC, 2-Track & 3-Track Sliding, Aluminium, GI & Steel Windows"
+    subtitle="Engineered for severe coastal monsoons, bug-free ventilation, and acoustic calm. Precision uPVC, 2-track/3-track sliding systems, aluminium, GI, and steel windows built in Surathkal, Mangaluru."
+    badge="6 WEATHER-SEALED COASTAL WINDOW SERIES"
     video={bannerVideo}
     breadcrumbs={[
       { label: 'Services', href: '/services/' },
@@ -102,13 +165,28 @@ const windowTypes = [
     serviceName="Architectural Windows"
   />
 
+  <!-- Quick Window Series Anchor Jump -->
+  <div class="bg-white/95 border-b border-zinc-200 sticky top-[72px] sm:top-[84px] md:top-[92px] lg:top-[104px] z-30 backdrop-blur-md shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 overflow-x-auto scrollbar-none flex items-center gap-2">
+      <span class="text-xs font-bold text-amber-800 uppercase tracking-wider shrink-0 mr-2">Jump To:</span>
+      {windowTypes.map((w) => (
+        <a
+          href={`#${w.id}`}
+          class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-zinc-50 border border-zinc-200 hover:border-amber-400 text-zinc-700 hover:text-amber-800 transition-colors shrink-0 shadow-sm"
+        >
+          {w.name.split(' (')[0]}
+        </a>
+      ))}
+    </div>
+  </div>
+
   <!-- Detailed Window Sections: Photography as Hero -->
   <section class="py-10 sm:py-16 bg-white space-y-16">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20">
       {windowTypes.map((item, index) => (
         <div
           id={item.id}
-          class="scroll-mt-36 pt-6 border-t border-zinc-200 first:border-t-0 first:pt-0"
+          class="scroll-mt-44 pt-6 border-t border-zinc-200 first:border-t-0 first:pt-0"
         >
           <div class={`grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center ${index % 2 === 1 ? 'lg:flex-row-reverse' : ''}`}>
             
