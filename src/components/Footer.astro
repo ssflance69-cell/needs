@@ -128,12 +128,8 @@ const currentYear = new Date().getFullYear();
             <span class="text-zinc-300">{siteConfig.address.fullFormatted}</span>
           </div>
           <div class="flex items-center gap-2">
-            <span class="text-amber-300 font-semibold">Email:</span>
-            <a href={`mailto:${siteConfig.email}`} class="text-white hover:text-amber-400 underline">{siteConfig.email}</a>
-          </div>
-          <div class="flex items-center gap-2">
             <span class="text-amber-300 font-semibold">WhatsApp:</span>
-            <span class="text-zinc-300">+91 93531 54607 / +91 84312 84752</span>
+            <span class="text-zinc-300">+91 93531 54607 / +91 93539 98851</span>
           </div>
         </div>
 
@@ -151,16 +147,10 @@ const currentYear = new Date().getFullYear();
       </div>
     </div>
 
-    <!-- Bottom Bar / Legal & GSTIN -->
+    <!-- Bottom Bar -->
     <div class="mt-12 pt-8 border-t border-zinc-900 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-zinc-500">
-      <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4 text-center sm:text-left">
-        <div>
-          &copy; {currentYear} {siteConfig.name}. All rights reserved.
-        </div>
-        <div class="text-zinc-800 hidden sm:inline">•</div>
-        <div>
-          GSTIN: <span class="text-amber-300 font-medium">{siteConfig.gstin}</span>
-        </div>
+      <div class="text-center sm:text-left">
+        &copy; {currentYear} {siteConfig.name}. All rights reserved.
       </div>
 
       <div class="text-center md:text-right text-xs text-zinc-500">

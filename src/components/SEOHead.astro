@@ -56,12 +56,11 @@ const localBusinessSchema = {
   image: fullOgImageUrl,
   description: siteConfig.longDescription,
   telephone: siteConfig.whatsappNumbers[0].telNumber,
-  email: siteConfig.email,
   priceRange: '₹₹',
   address: {
     '@type': 'PostalAddress',
     streetAddress: siteConfig.address.street,
-    addressLocality: 'Surathkal, Mangaluru',
+    addressLocality: `${siteConfig.address.locality}, ${siteConfig.address.city}`,
     addressRegion: siteConfig.address.state,
     postalCode: siteConfig.address.pincode,
     addressCountry: siteConfig.address.country,

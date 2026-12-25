@@ -58,29 +58,29 @@ export const siteConfig = {
     {
       id: 'wa-2',
       label: 'WhatsApp 2 (Technical & Site Support)',
-      displayNumber: '+91 84312 84752',
-      waNumber: '918431284752',
-      telNumber: '+918431284752',
+      displayNumber: '+91 93539 98851',
+      waNumber: '919353998851',
+      telNumber: '+919353998851',
       description: 'Project consultation, fabrication & updates',
     },
   ] as WhatsAppNumber[],
 
   // Address and Location
   address: {
-    street: '[STREET/LANDMARK]', // PLACEHOLDER: Confirm with client
-    locality: 'Surathkal',
+    street: 'Sri Gokarnanatha Complex, beside Kings Marbles, NH 66',
+    locality: 'Baikampady',
     city: 'Mangaluru',
     district: 'Dakshina Kannada',
     state: 'Karnataka',
-    pincode: '[PINCODE]', // PLACEHOLDER: Confirm with client (e.g. 575014)
+    pincode: '575001',
     country: 'IN',
-    fullFormatted: '[STREET/LANDMARK], Surathkal, Mangaluru, Karnataka [PINCODE]',
+    fullFormatted: 'Sri Gokarnanatha Complex, beside Kings Marbles, NH 66, Baikampady (Udupi–Mangalore Highway), Mangaluru – 575001',
     coordinates: {
-      latitude: 12.9833, // Surathkal, Mangaluru
+      latitude: 12.9833, // Surathkal / Baikampady, Mangaluru
       longitude: 74.8000,
     },
     googleMapsDirectionsUrl:
-      'https://www.google.com/maps/dir/?api=1&destination=Surathkal,+Mangaluru,+Karnataka,+India',
+      'https://www.google.com/maps/dir/?api=1&destination=Sri+Gokarnanatha+Complex,+Baikampady,+Mangaluru,+Karnataka+575001,+India',
     googleMapsEmbedUrl:
       'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.892795123956!2d74.79374!3d12.98188!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba35a0980ef2c8b%3A0x7d6f5ad41a8fa194!2sSurathkal%2C%20Mangaluru%2C%20Karnataka!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin',
   },
