@@ -4,7 +4,7 @@ import sitemap from '@astrojs/sitemap';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://needs.group',
+  site: 'https://needsteel.in',
   output: 'static',
   build: {
     format: 'directory'
@@ -20,10 +20,10 @@ export default defineConfig({
   ],
   vite: {
     preview: {
-      allowedHosts: ['needs-2ri2.onrender.com', '.onrender.com', 'localhost'],
+      allowedHosts: ['needsteel.in', 'www.needsteel.in', 'needs-2ri2.onrender.com', '.onrender.com', 'localhost'],
     },
     server: {
-      allowedHosts: ['needs-2ri2.onrender.com', '.onrender.com', 'localhost'],
+      allowedHosts: ['needsteel.in', 'www.needsteel.in', 'needs-2ri2.onrender.com', '.onrender.com', 'localhost'],
     },
   },
 });

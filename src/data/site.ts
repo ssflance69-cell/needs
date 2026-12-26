@@ -34,8 +34,8 @@ export const siteConfig = {
     'Premier specialist in architectural glass, PVD coated, steel & aluminium railings, uPVC 2-track & 3-track windows, glass canopies, interior fabrication, and construction in Surathkal, Mangaluru, Karnataka.',
   longDescription:
     'Needs Group is a premier architectural metal fabrication and construction specialist based in Surathkal, Mangaluru. With over 15 years of precision engineering experience and 900+ completed railing projects across coastal Karnataka, we deliver custom steel, PVD titanium-coated, GI, glass, wood, and aluminium railings, uPVC & aluminium 2-track/3-track windows, glass canopies, commercial & residential interiors, and turnkey construction.',
-  url: 'https://needs.group',
-  domain: 'needs.group',
+  url: 'https://needsteel.in',
+  domain: 'needsteel.in',
   locale: 'en_IN',
   language: 'en-IN',
   establishedYear: 2009,

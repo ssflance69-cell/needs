@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://needs.group/sitemap-index.xml
+Sitemap: https://needsteel.in/sitemap-index.xml
