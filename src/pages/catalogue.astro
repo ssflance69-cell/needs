@@ -28,6 +28,12 @@ const waNumbers = [
     <meta name="description" content="Official 22-page digital product catalogue of Needs Steel & Infra, Mangaluru." />
     <!-- Unlisted QR-only page: keep out of search engines -->
     <meta name="robots" content="noindex, nofollow" />
+    <!-- Forward legacy printed/shared Render QR scans to our custom domain -->
+    <script is:inline>
+      if (window.location.hostname === 'needs-2ri2.onrender.com') {
+        window.location.replace('https://needsteel.in/catalogue/');
+      }
+    </script>
     <link rel="icon" type="image/png" href="/images/logo/needs-favicon.png" />
 
     <style is:inline>
