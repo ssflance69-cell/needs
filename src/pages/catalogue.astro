@@ -1,7 +1,7 @@
 ---
 import '../styles/global.css';
 
-const pdfUrl = '/docs/needs-catalogue.pdf?v=6';
+const pdfUrl = '/docs/needs-catalogue.pdf?v=7';
 const waText = encodeURIComponent(
   'Hi Needs Steel & Infra, I scanned your card and viewed your catalogue. I would like a quote.'
 );
@@ -15,6 +15,11 @@ const waNumbers = [
     label: 'Workshop & Site Support',
     display: '+91 93539 98851',
     wa: '919353998851',
+  },
+  {
+    label: 'Direct Enquiries',
+    display: '+91 84312 84752',
+    wa: '918431284752',
   },
 ];
 ---
@@ -180,6 +185,13 @@ const waNumbers = [
               <span>+91 93539 98851</span>
               <span class="text-[11px] font-semibold text-[#206d3f]">Call →</span>
             </a>
+            <a
+              href="tel:+918431284752"
+              class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-white/75 border border-[#161c1a]/10 text-sm font-bold"
+            >
+              <span>+91 84312 84752</span>
+              <span class="text-[11px] font-semibold text-[#206d3f]">Call →</span>
+            </a>
           </div>
 
           <p class="text-[11px] text-[#161c1a]/75 leading-relaxed pt-2 border-t border-[#161c1a]/15">
@@ -203,9 +215,10 @@ const waNumbers = [
     <footer class="w-full border-t border-[#f0e9d7]/10 bg-[#161c1a] text-[#f0e9d7]/65 text-[11px] py-3 px-4">
       <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
         <span>Needs Steel &amp; Infra • Baikampady, Mangaluru</span>
-        <div class="flex items-center gap-4">
+        <div class="flex flex-wrap items-center gap-4">
           <a href="tel:+919353154607" class="hover:text-[#f0e9d7]">+91 93531 54607</a>
           <a href="tel:+919353998851" class="hover:text-[#f0e9d7]">+91 93539 98851</a>
+          <a href="tel:+918431284752" class="hover:text-[#f0e9d7]">+91 84312 84752</a>
         </div>
       </div>
     </footer>
