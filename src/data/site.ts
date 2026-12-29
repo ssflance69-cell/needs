@@ -203,7 +203,7 @@ export const siteConfig = {
       shortDescription: 'CNC laser-cut metal balustrade panels in leaf, geometric, and custom architectural patterns framed with sturdy powder-coated posts.',
       detailUrl: '/services/railings/#laser-cut-railing',
       iconName: 'laser-cut-railing',
-      heroImage: '/images/services/laser-cut-railing.webp',
+      heroImage: '/images/services/laser-cut-railing.webp?v=2',
     },
     {
       id: 'french-railing',
@@ -214,7 +214,7 @@ export const siteConfig = {
       shortDescription: 'Classic wrought metalwork featuring flowing scrolls and ornamental medallions under a shaped handrail for villas and formal staircases.',
       detailUrl: '/services/railings/#french-railing',
       iconName: 'french-railing',
-      heroImage: '/images/services/french-railing.webp?v=2',
+      heroImage: '/images/services/french-railing.webp?v=3',
     },
     {
       id: 'upvc-window',
