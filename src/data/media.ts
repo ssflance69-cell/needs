@@ -156,7 +156,7 @@ export const mediaManifest: MediaManifest = {
       caption: 'Luxury hardwood handrails paired with modern metal accents.',
     },
     'aluminium-railing': {
-      image: '/images/services/aluminium-railing.webp?v=3',
+      image: '/images/services/aluminium-railing.webp?v=4',
       alt: 'Matte black extruded aluminium and glass staircase railing installation',
       caption: '100% rustproof lightweight extruded aluminium balcony balustrades.',
     },
@@ -359,7 +359,7 @@ export const mediaManifest: MediaManifest = {
       title: 'Coastal Aluminium Balustrade System',
       category: 'railings',
       type: 'image',
-      image: '/images/projects/project-05-aluminium-railing.webp?v=3',
+      image: '/images/projects/project-05-aluminium-railing.webp?v=4',
       alt: 'Matte black extruded aluminium and toughened glass staircase railing installation',
       location: 'Baikampady, Mangaluru',
       description: 'Extruded architectural aluminium with 25-micron anodic oxidation, 100% immune to salt-spray corrosion.',

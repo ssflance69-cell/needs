@@ -181,7 +181,7 @@ export const siteConfig = {
       shortDescription: 'Lightweight, 100% corrosion-proof extruded aluminium railings with anodized or architectural powder finishes.',
       detailUrl: '/services/railings/#aluminium-railing',
       iconName: 'aluminium',
-      heroImage: '/images/services/aluminium-railing.webp?v=3',
+      heroImage: '/images/services/aluminium-railing.webp?v=4',
     },
     {
       id: 'pvd-railing',
