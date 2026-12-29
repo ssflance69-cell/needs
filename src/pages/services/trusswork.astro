@@ -1,0 +1,144 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import PageBanner from '../../components/PageBanner.astro';
+import CTABanner from '../../components/CTABanner.astro';
+import { mediaManifest } from '../../data/media';
+
+const bannerVideo = mediaManifest.banners.construction;
+---
+
+<Layout
+  title="Steel Trusswork & Roofing Sheds in Mangaluru & Surathkal"
+  description="Custom heavy-gauge MS and GI steel trusswork, industrial warehouse sheds, commercial godowns, terrace roofing trusses, and coastal wind-rated roofing sheets fabricated in Surathkal, Mangaluru."
+  serviceSchema={{
+    name: 'Steel Trusswork & Roofing Shed Fabrication',
+    description: 'Precision welded structural steel roof trusses, purlins, warehouse sheds, parking shelters, and monsoon-proof sheet roofing across coastal Karnataka.',
+    serviceType: 'Steel Trusswork & Roofing Fabrication',
+  }}
+>
+  <PageBanner
+    title="Structural Steel Trusswork & Roofing Sheds"
+    subtitle="Custom-fabricated MS and GI roof trusses, purlins, columns, and color-coated roofing sheds engineered to withstand coastal Mangaluru monsoons and high wind loads."
+    badge="COASTAL WIND-RATED TRUSS FABRICATION"
+    video={bannerVideo}
+    breadcrumbs={[
+      { label: 'Services', href: '/services/' },
+      { label: 'Trusswork' },
+    ]}
+    serviceName="Trusswork & Roofing Sheds"
+  />
+
+  <section class="py-10 sm:py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+        <!-- Visual (7 Cols) -->
+        <div class="lg:col-span-7 space-y-3">
+          <div class="relative rounded-2xl overflow-hidden border border-zinc-200 shadow-xl bg-zinc-100 aspect-[16/10] group">
+            <img
+              src="/images/services/trusswork.webp"
+              alt="Custom welded steel roof trusswork and industrial shed fabrication in Mangaluru"
+              width="1248"
+              height="780"
+              loading="eager"
+              decoding="async"
+              class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+            <button
+              type="button"
+              data-lightbox-trigger
+              data-type="image"
+              data-image="/images/services/trusswork.webp"
+              data-title="Steel Trusswork & Roofing Shed"
+              data-description="Custom fabricated heavy-gauge steel roof trusses, purlins, and monsoon-proof corrugated sheet roofing in Mangaluru."
+              data-location="Surathkal & Mangaluru Installation"
+              class="absolute top-3 right-3 p-2.5 rounded-xl bg-zinc-950/70 hover:bg-zinc-950/90 text-white border border-white/20 backdrop-blur-md transition-all shadow-md"
+              title="Expand Full Photo"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7" />
+              </svg>
+            </button>
+          </div>
+          <div class="p-3.5 rounded-xl bg-white border border-zinc-200 text-xs text-zinc-700 shadow-sm flex items-center justify-between">
+            <div><span class="text-amber-800 font-bold">Specifications:</span> Heavy MS / GI Box &amp; Angle Sections | Anti-Rust Primer &amp; Enamel | Profile / Polycarbonate Sheets</div>
+            <span class="text-zinc-400 text-[11px] hidden sm:inline">Fabricated at Surathkal</span>
+          </div>
+        </div>
+
+        <!-- Content (5 Cols) -->
+        <div class="lg:col-span-5 space-y-5">
+          <div class="space-y-2">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-50 border border-amber-200 text-amber-900 text-xs font-semibold uppercase tracking-wider shadow-sm">
+              Engineered Span Strength
+            </div>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-zinc-900 font-heading">
+              Heavy-Duty Roof Trusses Built for <span class="text-gradient-bronze">Monsoon Durability</span>
+            </h2>
+            <p class="text-sm font-semibold text-amber-800">
+              Industrial sheds, godowns, rooftop trusses, car parks &amp; workshop roofs
+            </p>
+          </div>
+
+          <p class="text-zinc-600 text-sm sm:text-base leading-relaxed">
+            Built to handle coastal Karnataka's heavy 3,500mm+ monsoon rains and strong sea-breeze gusts, our steel trusswork systems combine precision-welded MS or galvanized iron (GI) roof trusses, rigid steel columns, and properly pitched purlins with leak-proof color-coated roofing sheets, gutters, and rolling-shutter framing.
+          </p>
+
+          <div class="space-y-3">
+            <h3 class="text-xs font-bold text-zinc-900 uppercase tracking-wider">Key Features</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-zinc-700">
+              <div class="p-3 rounded-lg bg-zinc-50 border border-zinc-200 flex items-start gap-2.5">
+                <span class="w-2 h-2 rounded-full bg-amber-700 mt-1 shrink-0"></span>
+                <span><strong class="text-zinc-900">Clear-Span Strength:</strong> Wide column-free interiors for warehouses, workshops, and halls.</span>
+              </div>
+              <div class="p-3 rounded-lg bg-zinc-50 border border-zinc-200 flex items-start gap-2.5">
+                <span class="w-2 h-2 rounded-full bg-amber-700 mt-1 shrink-0"></span>
+                <span><strong class="text-zinc-900">Coastal Rust Protection:</strong> Hot-dip GI or red-oxide zinc primer plus weather-grade topcoat.</span>
+              </div>
+              <div class="p-3 rounded-lg bg-zinc-50 border border-zinc-200 flex items-start gap-2.5">
+                <span class="w-2 h-2 rounded-full bg-amber-700 mt-1 shrink-0"></span>
+                <span><strong class="text-zinc-900">Complete Sheet Cladding:</strong> Color-coated metal, insulated, or skylight sheets with ridge vents &amp; gutters.</span>
+              </div>
+              <div class="p-3 rounded-lg bg-zinc-50 border border-zinc-200 flex items-start gap-2.5">
+                <span class="w-2 h-2 rounded-full bg-amber-700 mt-1 shrink-0"></span>
+                <span><strong class="text-zinc-900">Fast On-Site Erection:</strong> Pre-fabricated at Surathkal for clean, quick bolted &amp; welded installation.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="space-y-2">
+            <h3 class="text-xs font-bold text-zinc-500 uppercase tracking-wider">Ideal For</h3>
+            <ul class="space-y-1.5 text-xs text-zinc-600">
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-amber-700"></span><span>Industrial warehouses, godowns, factories &amp; workshops in Baikampady &amp; Mangaluru</span></li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-amber-700"></span><span>Residential rooftop terrace trusswork, Mangalore-tile support frames &amp; car-park sheds</span></li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-amber-700"></span><span>Commercial showrooms, farm storage units, sports courts &amp; covered walkways</span></li>
+            </ul>
+          </div>
+
+          <div class="pt-2 flex flex-wrap gap-3">
+            <button
+              type="button"
+              data-open-whatsapp
+              data-service="Trusswork & Roofing Sheds"
+              class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-gradient-to-r from-amber-700 via-amber-600 to-amber-800 hover:scale-[1.02] text-white font-bold text-xs uppercase tracking-wider shadow-md hover:shadow-lg transition-all"
+            >
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.007c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86.174.086.275.072.376-.044.101-.116.433-.506.549-.68.116-.173.231-.145.39-.086s1.011.477 1.184.564.289.13.332.202c.043.073.043.419-.101.824z"/></svg>
+              <span>Request Trusswork Quote</span>
+            </button>
+            <a
+              href="/contact/#enquiry-form"
+              class="inline-flex items-center gap-1.5 px-5 py-3 rounded-full bg-zinc-50 border border-zinc-200 text-zinc-800 text-xs font-semibold hover:border-amber-400 uppercase tracking-wider transition-colors shadow-sm"
+            >
+              <span>Schedule Site Measurement</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <CTABanner
+    title="Need Strong, Weatherproof Trusswork or Roofing Sheds?"
+    subtitle="Get custom structural sizing, sheet options, and a transparent site quotation for your property in Surathkal or Mangaluru."
+    serviceName="Trusswork & Roofing Shed Consultation"
+  />
+</Layout>

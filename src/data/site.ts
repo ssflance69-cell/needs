@@ -20,7 +20,7 @@ export interface ServiceItem {
   slug: string;
   sectionId?: string;
   shortDescription: string;
-  category: 'railings' | 'windows' | 'canopy' | 'gates' | 'interior';
+  category: 'railings' | 'windows' | 'canopy' | 'gates' | 'interior' | 'trusswork';
   detailUrl: string;
   iconName: string;
   heroImage: string;
@@ -314,6 +314,17 @@ export const siteConfig = {
       detailUrl: '/services/interior-work/#kitchen-interior',
       iconName: 'kitchen-interior',
       heroImage: '/images/services/kitchen-interior.webp',
+    },
+    {
+      id: 'trusswork',
+      name: 'Trusswork & Roofing Sheds',
+      slug: 'trusswork',
+      sectionId: 'trusswork',
+      category: 'trusswork',
+      shortDescription: 'Heavy-gauge MS & GI structural roof trusses, industrial warehouse sheds, terrace roofing, and monsoon-proof sheet cladding.',
+      detailUrl: '/services/trusswork/',
+      iconName: 'trusswork',
+      heroImage: '/images/services/trusswork.webp',
     },
   ],
 
