@@ -214,7 +214,7 @@ export const siteConfig = {
       shortDescription: 'Classic wrought metalwork featuring flowing scrolls and ornamental medallions under a shaped handrail for villas and formal staircases.',
       detailUrl: '/services/railings/#french-railing',
       iconName: 'french-railing',
-      heroImage: '/images/services/french-railing.webp',
+      heroImage: '/images/services/french-railing.webp?v=2',
     },
     {
       id: 'upvc-window',
