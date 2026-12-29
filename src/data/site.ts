@@ -134,7 +134,7 @@ export const siteConfig = {
       slug: 'railings',
       sectionId: 'steel-railing',
       category: 'railings',
-      shortDescription: 'Grade 304 and 316 stainless steel railings engineered for coastal weather resistance and timeless modern aesthetics.',
+      shortDescription: 'Grade 304 stainless steel railings engineered for coastal weather resistance and timeless modern aesthetics.',
       detailUrl: '/services/railings/#steel-railing',
       iconName: 'steel',
       heroImage: '/images/services/steel-railing.webp',
@@ -189,7 +189,7 @@ export const siteConfig = {
       slug: 'railings',
       sectionId: 'pvd-railing',
       category: 'railings',
-      shortDescription: 'Luxury vacuum PVD titanium-coated SS 304/316 railings in Champagne Gold, Rose Gold, Bronze, and Matte Black for duplex staircases and balconies.',
+      shortDescription: 'Luxury vacuum PVD titanium-coated SS 304 railings in Champagne Gold, Rose Gold, Bronze, and Matte Black for duplex staircases and balconies.',
       detailUrl: '/services/railings/#pvd-railing',
       iconName: 'pvd-railing',
       heroImage: '/images/services/pvd-railing.webp',
@@ -365,7 +365,7 @@ export const siteConfig = {
     {
       step: '03',
       title: 'Design & Transparent Quote',
-      description: 'We present 3D/2D structural schematics, material grading options (SS304/316, Toughened Glass, GI), and a transparent line-item quote in Indian Rupees (₹).',
+      description: 'We present 3D/2D structural schematics, material grading options (SS 304, Toughened Glass, GI), and a transparent line-item quote in Indian Rupees (₹).',
     },
     {
       step: '04',
@@ -388,7 +388,7 @@ export const siteConfig = {
   values: [
     {
       title: 'Coastal Weather Durability',
-      description: 'Mangaluru and Surathkal coastal air has high salinity. We use genuine SS304/SS316, marine-grade hardware, and hot-dip GI to ensure rust-free longevity.',
+      description: 'Mangaluru and Surathkal coastal air has high salinity. We use genuine SS 304, quality stainless hardware, and hot-dip GI to ensure rust-free longevity.',
     },
     {
       title: '900+ Proven Installations',
@@ -410,7 +410,7 @@ export const siteConfig = {
       name: 'Raghavendra Bhat',
       location: 'Surathkal, Mangaluru',
       project: 'Frameless Glass Railing & Steel Windows',
-      review: 'Needs Group installed frameless glass railings for our 3-storey villa near Surathkal beach. The quality of SS 316 fittings and 12mm toughened glass has withstood the coastal monsoon without a spot of rust. Highly professional team!',
+      review: 'Needs Group installed frameless glass railings for our 3-storey villa near Surathkal beach. The quality of SS 304 fittings and 12mm toughened glass has withstood the coastal monsoon without a spot of rust. Highly professional team!',
       rating: 5,
     },
     {

@@ -103,7 +103,7 @@ In `src/data/media.ts`, append a new object to the `mediaManifest.projects` arra
   image: '/images/projects/kadri-railing.webp',
   alt: 'Stainless steel balcony railing in Kadri, Mangaluru',
   location: 'Kadri, Mangaluru',
-  description: 'SS 316 satin brush balustrade with 12mm clear safety glass.',
+  description: 'SS 304 satin brush balustrade with 12mm clear safety glass.',
   clientType: 'Residential',
   completionYear: '2025',
 }
@@ -138,7 +138,7 @@ Every image and video slot across the website:
 | `public/images/services/construction-banner-poster.webp`| Construction (`/services/construction/`)| 1280 x 720 px | < 150 KB | Construction banner poster: steel building frame |
 | `public/videos/services/construction-banner.mp4` | Construction (`/services/construction/`)| 1280 x 720 px | < 3 MB | 10-15s silent loop: structural steel crane erection |
 | `public/videos/services/construction-banner.webm` | Construction (`/services/construction/`)| 1280 x 720 px | < 3 MB | WebM version of construction banner video |
-| `public/images/services/steel-railing.webp` | Railings / Services | 800 x 600 px | < 100 KB | Grade 304/316 SS staircase/balcony railing |
+| `public/images/services/steel-railing.webp` | Railings / Services | 800 x 600 px | < 100 KB | Grade 304 SS staircase/balcony railing |
 | `public/images/services/gi-railing.webp` | Railings / Services | 800 x 600 px | < 100 KB | Powder-coated galvanized iron railing |
 | `public/images/services/glass-railing.webp` | Railings / Services | 800 x 600 px | < 100 KB | Frameless toughened glass balcony balustrade |
 | `public/images/services/wood-railing.webp` | Railings / Services | 800 x 600 px | < 100 KB | Teak wood handrail with stainless steel insets |

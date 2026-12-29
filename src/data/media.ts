@@ -137,7 +137,7 @@ export const mediaManifest: MediaManifest = {
   serviceCards: {
     'steel-railing': {
       image: '/images/services/steel-railing.webp',
-      alt: 'Grade 304 and 316 stainless steel railing fabricated in Surathkal, Mangaluru',
+      alt: 'Grade 304 stainless steel railing fabricated in Surathkal, Mangaluru',
       caption: 'Marine-grade SS railings engineered for coastal climate longevity.',
     },
     'gi-railing': {
@@ -198,7 +198,7 @@ export const mediaManifest: MediaManifest = {
     'glass-canopy': {
       image: '/images/services/glass-canopy.webp',
       alt: 'Architectural structural glass canopy over entrance in Surathkal, Mangaluru',
-      caption: 'Sleek laminated glass canopies with SS 316 spider brackets.',
+      caption: 'Sleek laminated glass canopies with SS 304 spider brackets.',
     },
     'gates': {
       image: '/images/services/gates.webp',
@@ -252,7 +252,7 @@ export const mediaManifest: MediaManifest = {
     },
     {
       id: 'video-steel-staircase',
-      title: 'SS 316 Spiral Staircase Railing Fabrication',
+      title: 'SS 304 Spiral Staircase Railing Fabrication',
       category: 'railings',
       type: 'video',
       image: '/images/projects/steel-staircase-fabrication-poster.webp',
@@ -310,13 +310,13 @@ export const mediaManifest: MediaManifest = {
       image: '/images/projects/project-01-glass-balcony.webp',
       alt: 'Frameless toughened safety glass railing installed on seaside villa in Surathkal, Mangaluru',
       location: 'Surathkal Beach Road, Mangaluru',
-      description: '12mm clear toughened glass panels fitted with marine-grade SS 316 spigots offering unobstructed Arabian Sea views.',
+      description: '12mm clear toughened glass panels fitted with genuine SS 304 spigots offering unobstructed Arabian Sea views.',
       clientType: 'Residential',
       completionYear: '2024',
     },
     {
       id: 'proj-02',
-      title: 'SS 316 Spiral Staircase Balustrade',
+      title: 'SS 304 Spiral Staircase Balustrade',
       category: 'railings',
       type: 'video',
       image: '/images/projects/steel-staircase-fabrication-poster.webp',
@@ -418,7 +418,7 @@ export const mediaManifest: MediaManifest = {
       },
       alt: 'Video of glass canopy installation on commercial complex entrance in Mangaluru',
       location: 'Kottara Chowki, Mangaluru',
-      description: '13.52mm PVB laminated safety glass suspended by marine-grade SS 316 spider brackets and tie-rod tension trusses.',
+      description: '13.52mm PVB laminated safety glass suspended by genuine SS 304 spider brackets and tie-rod tension trusses.',
       clientType: 'Commercial',
       completionYear: '2023',
     },
@@ -476,9 +476,9 @@ export const mediaManifest: MediaManifest = {
       category: 'railings',
       type: 'image',
       image: '/images/projects/project-14-pvd-railing.webp',
-      alt: 'Luxury PVD champagne-gold coated SS 316 staircase and mezzanine glass railing in Mangaluru duplex villa',
+      alt: 'Luxury PVD champagne-gold coated SS 304 staircase and mezzanine glass railing in Mangaluru duplex villa',
       location: 'Kadri Hills, Mangaluru',
-      description: 'Vacuum PVD titanium champagne-gold coated SS 316 balusters and slotted handrail paired with 12mm crystal-clear toughened glass.',
+      description: 'Vacuum PVD titanium champagne-gold coated SS 304 balusters and slotted handrail paired with 12mm crystal-clear toughened glass.',
       clientType: 'Residential',
       completionYear: '2025',
     },
