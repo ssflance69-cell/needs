@@ -11,7 +11,7 @@ export interface MediaVideoSource {
 export interface ProjectMediaItem {
   id: string;
   title: string;
-  category: 'railings' | 'windows' | 'canopy' | 'gates' | 'interior' | 'construction';
+  category: 'railings' | 'windows' | 'canopy' | 'gates' | 'interior';
   type: 'image' | 'video';
   image: string; // Used as image or video poster
   videoSources?: {
@@ -445,18 +445,6 @@ export const mediaManifest: MediaManifest = {
       description: 'Slim-profile matte black steel grid frames with acoustic fluted privacy glass for modern open-plan homes.',
       clientType: 'Residential',
       completionYear: '2024',
-    },
-    {
-      id: 'proj-12',
-      title: 'Commercial Multi-Level Structural Steel Frame',
-      category: 'construction',
-      type: 'image',
-      image: '/images/projects/project-12-construction-frame.webp',
-      alt: 'Structural steel framing and civil construction erection in Surathkal',
-      location: 'Surathkal, Mangaluru',
-      description: 'Heavy structural steel columns, composite decking, and precision foundation anchoring for a commercial retail showroom.',
-      clientType: 'Commercial',
-      completionYear: '2023',
     },
     {
       id: 'proj-13-gates',

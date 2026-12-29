@@ -20,7 +20,7 @@ export interface ServiceItem {
   slug: string;
   sectionId?: string;
   shortDescription: string;
-  category: 'railings' | 'windows' | 'canopy' | 'gates' | 'interior' | 'construction';
+  category: 'railings' | 'windows' | 'canopy' | 'gates' | 'interior';
   detailUrl: string;
   iconName: string;
   heroImage: string;
@@ -31,9 +31,9 @@ export const siteConfig = {
   legalName: 'Needs Group [CONFIRM OFFICIAL REGISTERED NAME]',
   tagline: 'Built around your needs.',
   shortDescription:
-    'Premier specialist in architectural glass, PVD coated, steel & aluminium railings, uPVC 2-track & 3-track windows, glass canopies, interior fabrication, and construction in Surathkal, Mangaluru, Karnataka.',
+    'Premier specialist in architectural glass, PVD coated, steel & aluminium railings, uPVC 2-track & 3-track windows, glass canopies, and interior fabrication in Surathkal, Mangaluru, Karnataka.',
   longDescription:
-    'Needs Group is a premier architectural metal fabrication and construction specialist based in Surathkal, Mangaluru. With over 15 years of precision engineering experience and 900+ completed railing projects across coastal Karnataka, we deliver custom steel, PVD titanium-coated, GI, glass, wood, and aluminium railings, uPVC & aluminium 2-track/3-track windows, glass canopies, commercial & residential interiors, and turnkey construction.',
+    'Needs Group is a premier architectural metal fabrication specialist based in Surathkal, Mangaluru. With over 15 years of precision engineering experience and 900+ completed railing projects across coastal Karnataka, we deliver custom steel, PVD titanium-coated, GI, glass, wood, and aluminium railings, uPVC & aluminium 2-track/3-track windows, glass canopies, and commercial & residential interiors.',
   url: 'https://needsteel.in',
   domain: 'needsteel.in',
   locale: 'en_IN',
@@ -336,17 +336,6 @@ export const siteConfig = {
       detailUrl: '/services/interior-work/#kitchen-interior',
       iconName: 'kitchen-interior',
       heroImage: '/images/services/kitchen-interior.webp',
-    },
-    {
-      id: 'construction',
-      name: 'Construction',
-      slug: 'construction',
-      sectionId: 'construction',
-      category: 'construction',
-      shortDescription: 'End-to-end residential and commercial structural construction, civil works, elevations, and structural steel framing.',
-      detailUrl: '/services/construction/',
-      iconName: 'construction',
-      heroImage: '/images/services/construction.webp',
     },
   ],
 

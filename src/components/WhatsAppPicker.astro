@@ -5,7 +5,7 @@ interface Props {
   defaultService?: string;
 }
 
-const { defaultService = 'fabrication & construction services' } = Astro.props;
+const { defaultService = 'railings, windows & fabrication services' } = Astro.props;
 const numbers = siteConfig.whatsappNumbers;
 ---
 
@@ -115,7 +115,7 @@ const numbers = siteConfig.whatsappNumbers;
     const optionBtns = document.querySelectorAll('.contact-option-btn');
 
     let currentMode: 'whatsapp' | 'call' = 'whatsapp';
-    let currentService = 'fabrication & construction services';
+    let currentService = 'railings, windows & fabrication services';
     let previousActiveElement: HTMLElement | null = null;
 
     function buildWhatsAppUrl(number: string, service: string) {

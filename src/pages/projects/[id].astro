@@ -115,25 +115,6 @@ const categoryDetails: Record<string, { label: string; features: string[]; specs
       'Acoustic Damping': 'Internal rubber channel isolators',
     },
   },
-  construction: {
-    label: 'Turnkey Structural Construction',
-    features: [
-      'Certified structural steel columns, beams, and composite metal decking',
-      'Precision anchor bolt foundation layout surveyed with digital laser levels',
-      'Stick welding and Grade 8.8 high-tensile bolted moment connections',
-      'Full compliance with Indian standard building codes for coastal wind loads',
-      'Turnkey civil execution from foundation footing to roof elevation handover',
-    ],
-    specs: {
-      'Steel Sections': 'Standard ISMB / ISMC / SHS heavy rolled structural sections',
-      'Bolting Grade': 'High-tensile Grade 8.8 structural bolts',
-      'Foundation Anchors': 'Heavy mechanical & chemical resin anchors',
-      'Rustproofing': 'Zinc chromate red oxide primer + Epoxy topcoat',
-      'Location': project.location,
-      'Project Category': `${project.clientType} Structural Construction`,
-      'Survey Method': 'Digital total-station laser alignment',
-    },
-  },
 };
 
 const categoryInfo = categoryDetails[project.category] || categoryDetails.railings;
