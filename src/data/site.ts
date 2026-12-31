@@ -72,15 +72,15 @@ export const siteConfig = {
     city: 'Mangaluru',
     district: 'Dakshina Kannada',
     state: 'Karnataka',
-    pincode: '575001',
+    pincode: '575011',
     country: 'IN',
-    fullFormatted: 'Sri Gokarnanatha Complex, beside Kings Marbles, NH 66, Baikampady (Udupi–Mangalore Highway), Mangaluru – 575001',
+    fullFormatted: 'Sri Gokarnanatha Complex, beside Kings Marbles, NH 66, Baikampady (Udupi–Mangalore Highway), Mangaluru – 575011',
     coordinates: {
       latitude: 12.9833, // Surathkal / Baikampady, Mangaluru
       longitude: 74.8000,
     },
     googleMapsDirectionsUrl:
-      'https://www.google.com/maps/dir/?api=1&destination=Sri+Gokarnanatha+Complex,+Baikampady,+Mangaluru,+Karnataka+575001,+India',
+      'https://www.google.com/maps/dir/?api=1&destination=Sri+Gokarnanatha+Complex,+Baikampady,+Mangaluru,+Karnataka+575011,+India',
     googleMapsEmbedUrl:
       'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.892795123956!2d74.79374!3d12.98188!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba35a0980ef2c8b%3A0x7d6f5ad41a8fa194!2sSurathkal%2C%20Mangaluru%2C%20Karnataka!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin',
   },
