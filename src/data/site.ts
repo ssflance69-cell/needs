@@ -72,15 +72,15 @@ export const siteConfig = {
     city: 'Mangaluru',
     district: 'Dakshina Kannada',
     state: 'Karnataka',
-    pincode: '575001',
+    pincode: '575011',
     country: 'IN',
-    fullFormatted: 'Sri Gokarnanatha Complex, beside Kings Marbles, NH 66, Baikampady (Udupi–Mangalore Highway), Mangaluru – 575001',
+    fullFormatted: 'Sri Gokarnanatha Complex, beside Kings Marbles, NH 66, Baikampady (Udupi–Mangalore Highway), Mangaluru – 575011',
     coordinates: {
       latitude: 12.9833, // Surathkal / Baikampady, Mangaluru
       longitude: 74.8000,
     },
     googleMapsDirectionsUrl:
-      'https://www.google.com/maps/dir/?api=1&destination=Sri+Gokarnanatha+Complex,+Baikampady,+Mangaluru,+Karnataka+575001,+India',
+      'https://www.google.com/maps/dir/?api=1&destination=Sri+Gokarnanatha+Complex,+Baikampady,+Mangaluru,+Karnataka+575011,+India',
     googleMapsEmbedUrl:
       'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.892795123956!2d74.79374!3d12.98188!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba35a0980ef2c8b%3A0x7d6f5ad41a8fa194!2sSurathkal%2C%20Mangaluru%2C%20Karnataka!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin',
   },
@@ -145,7 +145,7 @@ export const siteConfig = {
       slug: 'railings',
       sectionId: 'steel-railing',
       category: 'railings',
-      shortDescription: 'Grade 304 stainless steel railings engineered for coastal weather resistance and timeless modern aesthetics.',
+      shortDescription: 'Grade 316 stainless steel railings engineered for coastal weather resistance and timeless modern aesthetics.',
       detailUrl: '/services/railings/#steel-railing',
       iconName: 'steel',
       heroImage: '/images/services/steel-railing.webp',
@@ -189,7 +189,7 @@ export const siteConfig = {
       slug: 'railings',
       sectionId: 'pvd-railing',
       category: 'railings',
-      shortDescription: 'Luxury vacuum PVD titanium-coated SS 304 railings in Champagne Gold, Rose Gold, Bronze, and Matte Black for duplex staircases and balconies.',
+      shortDescription: 'Luxury vacuum PVD titanium-coated SS 316 railings in Champagne Gold, Rose Gold, Bronze, and Matte Black for duplex staircases and balconies.',
       detailUrl: '/services/railings/#pvd-railing',
       iconName: 'pvd-railing',
       heroImage: '/images/services/pvd-railing.webp',
@@ -255,7 +255,7 @@ export const siteConfig = {
       slug: 'windows',
       sectionId: 'three-track-window',
       category: 'windows',
-      shortDescription: 'Triple-rail sliding window systems combining dual toughened-glass shutters with a dedicated 3rd-track rustproof SS 304 mosquito mesh sash.',
+      shortDescription: 'Triple-rail sliding window systems combining dual toughened-glass shutters with a dedicated 3rd-track rustproof SS 316 mosquito mesh sash.',
       detailUrl: '/services/windows/#three-track-window',
       iconName: 'three-track-window',
       heroImage: '/images/services/three-track-window.webp?v=2',
@@ -343,7 +343,7 @@ export const siteConfig = {
     {
       step: '03',
       title: 'Design & Transparent Quote',
-      description: 'We present 3D/2D structural schematics, material grading options (SS 304, Toughened Glass, GI), and a transparent line-item quote in Indian Rupees (₹).',
+      description: 'We present 3D/2D structural schematics, material grading options (SS 316, Toughened Glass, GI), and a transparent line-item quote in Indian Rupees (₹).',
     },
     {
       step: '04',
@@ -366,7 +366,7 @@ export const siteConfig = {
   values: [
     {
       title: 'Coastal Weather Durability',
-      description: 'Mangaluru and Surathkal coastal air has high salinity. We use genuine SS 304, quality stainless hardware, and hot-dip GI to ensure rust-free longevity.',
+      description: 'Mangaluru and Surathkal coastal air has high salinity. We use genuine SS 316, quality stainless hardware, and hot-dip GI to ensure rust-free longevity.',
     },
     {
       title: '900+ Proven Installations',
@@ -388,7 +388,7 @@ export const siteConfig = {
       name: 'Raghavendra Bhat',
       location: 'Surathkal, Mangaluru',
       project: 'Frameless Glass Railing & Steel Windows',
-      review: 'Needs Group installed frameless glass railings for our 3-storey villa near Surathkal beach. The quality of SS 304 fittings and 12mm toughened glass has withstood the coastal monsoon without a spot of rust. Highly professional team!',
+      review: 'Needs Group installed frameless glass railings for our 3-storey villa near Surathkal beach. The quality of SS 316 fittings and 12mm toughened glass has withstood the coastal monsoon without a spot of rust. Highly professional team!',
       rating: 5,
     },
     {
